@@ -9,3 +9,4 @@
 1. [取得アイテム集計機能を使いたい => `count`/`show_item_counts`/`reset_item_counts`](item)
 1. [キーワードで別のアプリやコマンドを実行したい => `command`](command)
 1. [キーワードでURLで提供されるサービスのGET/POSTリクエストを叩きたい => `get`/`post`](get_and_post)
+1. [ログの取得間隔を変更したい](polling_rate)
