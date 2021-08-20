@@ -29,7 +29,7 @@
 
 `Windows Terminal` を使うと [Myrica M](https://myrica.estable.jp/) でも横方向の全角と半角による桁ずれが起こりません↓。
 
-![image](https://user-images.githubusercontent.com/87113349/130214736-11c39984-78ab-4c2a-9d17-aa585ece5ada.png)
+![image](https://user-images.githubusercontent.com/87113349/130221721-4037ff47-5cc8-4618-a663-39903bd43a2e.png)
 
 `Windows Terminal` で NGS Log Action を使用したい場合は、↓のような設定を `Windows Terminal` の設定に記述すると使用できるようになります。（`%USERPROFILE%\\my-app-folder` など書いているあたりは実際には各自の環境で NGS Log Action をインストールしたディレクトリーを設定して下さい。）もし、他に `Windows Terminal` の用途が無い場合はデフォルトでこのプロファイルが起動する設定も併せて行うと便利かもしれません。
 
