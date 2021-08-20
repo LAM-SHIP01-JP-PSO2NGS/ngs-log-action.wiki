@@ -62,7 +62,7 @@ datetime_format = "%T"
 
 ![image](https://user-images.githubusercontent.com/87113349/130214736-11c39984-78ab-4c2a-9d17-aa585ece5ada.png)
 
-`Windows Terminal` で NGS Log Action を使用したい場合は、↓のような設定を `Windows Terminal` の設定に記述すると使用できるようになります。もし、他に `Windows Terminal` の用途が無い場合はデフォルトでこのプロファイルが起動する設定も併せて行うと便利かもしれません。
+`Windows Terminal` で NGS Log Action を使用したい場合は、↓のような設定を `Windows Terminal` の設定に記述すると使用できるようになります。（`%USERPROFILE%\\my-app-folder` など書いているあたりは実際には各自の環境で NGS Log Action をインストールしたディレクトリーを設定して下さい。）もし、他に `Windows Terminal` の用途が無い場合はデフォルトでこのプロファイルが起動する設定も併せて行うと便利かもしれません。
 
 ```json
     {
